@@ -26,37 +26,6 @@ running through my veins.
 - System Administration & Monitoring
 - Security & Performance Optimization
 
-## Tech Stack
-
-### Languages
-
-[![Languages](https://skillicons.dev/icons?i=js,ts,python,bash)](https://skillicons.dev)
-
-### Frontend
-
-[![Frontend](https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind)](https://skillicons.dev)
-
-### Backend & Databases
-
-[![Backend](https://skillicons.dev/icons?i=nodejs,postgres,redis)](https://skillicons.dev)
-
-### Cloud & Infrastructure
-
-[![Infrastructure](https://skillicons.dev/icons?i=aws,terraform,docker,nginx,linux,raspberrypi,cloudflare)](https://skillicons.dev)
-
-### CI/CD & Automation
-
-[![Automation](https://skillicons.dev/icons?i=git,github,githubactions)](https://skillicons.dev)
-
-### Tools & Platforms
-
-[![Tools](https://skillicons.dev/icons?i=vercel,vscode,obsidian)](https://skillicons.dev)
-
----
-
-## Connect
-
-[Portfolio](https://taibrid.com) · [LinkedIn](https://www.linkedin.com/in/p0k4/)
 
 ---
 
